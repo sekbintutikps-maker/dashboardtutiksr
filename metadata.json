@@ -1,0 +1,6 @@
+{
+  "name": "DASHBOARD MANAJEMEN MUTU DAN SUPERVISI SEKOLAH BINA",
+  "description": "Sistem informasi manajemen mutu pendidikan, supervisi akademik dan manajerial, pemetaan 8 SNP dan Rapor Pendidikan, serta program pendampingan sekolah binaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
